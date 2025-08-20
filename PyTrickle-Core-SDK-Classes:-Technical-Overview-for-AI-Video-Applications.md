@@ -1,5 +1,3 @@
-# PyTrickle Core SDK Classes: Technical Overview for AI Video Applications
-
 This document provides a comprehensive technical overview of the core classes in the PyTrickle SDK essential for developing AI-powered video, audio, and data streaming applications for the Livepeer network.
 
 ## Architecture Overview
