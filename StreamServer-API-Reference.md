@@ -1,4 +1,4 @@
-#This document provides the complete API specification for PyTrickle's StreamServer, including all endpoints, request/response models, and configuration options.
+This document provides the complete API specification for PyTrickle's StreamServer, including all endpoints, request/response models, and configuration options.
 
 ## Overview
 
